@@ -61,6 +61,6 @@ jobs:
       run: grep -v '^#' .github/scripts/spellcheck.words >  wordlist.txt
 
     - name: Check Spelling
-      uses: rojopolis/spellcheck-github-actions@v0
+      uses: rojopolis/spellcheck-github-actions@889755ea86df2d6fdafc6cb169372029f8a5d6bb # v1
       with:
         config_path: .github/scripts/spellcheck.yaml
